@@ -1,0 +1,16 @@
+.event-card {
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+.event-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.event-card-body {
+  padding: 22px;
+}
